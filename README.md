@@ -10,3 +10,5 @@ A simple tool for converting numbers between different bases.
 
 ## Purpose
 To make number base conversion easier.
+## Usage
+Choose the source and target number systems to convert numerical values.
