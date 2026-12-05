@@ -12,3 +12,5 @@ A simple tool for converting numbers between different bases.
 To make number base conversion easier.
 ## Usage
 Choose the source and target number systems to convert numerical values.
+## Project Goals
+Support convenient recipe adjustments for different portions.
