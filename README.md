@@ -14,3 +14,6 @@ To make number base conversion easier.
 Choose the source and target number systems to convert numerical values.
 ## Project Goals
 Support convenient recipe adjustments for different portions.
+## Key Benefits
+- Flexible number conversion
+- Multiple numerical formats
