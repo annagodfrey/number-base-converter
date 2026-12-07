@@ -17,3 +17,5 @@ Support convenient recipe adjustments for different portions.
 ## Key Benefits
 - Flexible number conversion
 - Multiple numerical formats
+## Future Improvements
+- Add step-by-step conversion explanations.
