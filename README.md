@@ -19,3 +19,5 @@ Support convenient recipe adjustments for different portions.
 - Multiple numerical formats
 ## Future Improvements
 - Add step-by-step conversion explanations.
+## Usage Tips
+Verify converted values using a known example.
