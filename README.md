@@ -21,3 +21,5 @@ Support convenient recipe adjustments for different portions.
 - Add step-by-step conversion explanations.
 ## Usage Tips
 Verify converted values using a known example.
+## Maintenance Notes
+Check invalid digits in supported number systems.
